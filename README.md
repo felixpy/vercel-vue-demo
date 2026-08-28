@@ -1,3 +1,5 @@
+
+
 ![Vue.js Logo](https://github.com/vercel/vercel/blob/master/packages/frameworks/logos/vue.svg)
 
 # Vue.js Example
@@ -19,6 +21,8 @@ To get started with Vue.js deployed with Vercel, you can use the [Vue CLI](https
 ```shell
 $ vue create
 ```
+
+You can start a local development server with `npm run serve`.
 
 ### Deploying From Your Terminal
 
